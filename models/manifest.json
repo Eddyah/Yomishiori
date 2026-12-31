@@ -1,0 +1,27 @@
+{
+  "files": [
+    "detection/ort/PP-OCRv6_tiny_det.ort",
+    "recognition/ort/PP-OCRv6_tiny_rec.ort",
+    "recognition/ppocrv6_tiny_dict.txt",
+    "detection/ort/PP-OCRv6_small_det.ort",
+    "recognition/ort/PP-OCRv6_small_rec.ort",
+    "recognition/ppocrv6_dict.txt",
+    "detection/PP-OCRv5_mobile_det_infer.onnx",
+    "recognition/PP-OCRv5_mobile_rec_infer.onnx",
+    "recognition/ppocrv5_dict.txt",
+    "detection/PP-OCRv6_tiny_det.onnx",
+    "recognition/PP-OCRv6_tiny_rec.onnx",
+    "detection/PP-OCRv6_small_det.onnx",
+    "recognition/PP-OCRv6_small_rec.onnx"
+  ],
+  "onnx": {
+    "v6-tiny": {
+      "detection": "detection/PP-OCRv6_tiny_det.onnx",
+      "recognition": "recognition/PP-OCRv6_tiny_rec.onnx"
+    },
+    "v6-small": {
+      "detection": "detection/PP-OCRv6_small_det.onnx",
+      "recognition": "recognition/PP-OCRv6_small_rec.onnx"
+    }
+  }
+}
